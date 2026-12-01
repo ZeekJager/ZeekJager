@@ -48,14 +48,17 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/ZeekJager/Real-Estate-Management-System">
+        <img src="https://raw.githubusercontent.com/ZeekJager/Real-Estate-Management-System/main/docs/screenshots/banner.png" alt="EthioHomes real estate marketplace" />
+      </a>
+      <h3><a href="https://github.com/ZeekJager/Real-Estate-Management-System">🏠 EthioHomes · Real Estate Marketplace</a></h3>
+      <p>A property marketplace for Ethiopia: listings with search and filters, an animated dark UI, owner chat, video tours, a member dashboard and Chapa payments verified server-side. Hardened with prepared statements, hashed passwords and upload checks, with Docker and CI.</p>
+      <p><code>PHP 8</code> <code>MySQL</code> <code>JavaScript</code> <code>Chart.js</code> <code>Docker</code> <code>GitHub Actions</code></p>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/ZeekJager/E-Commerce-Backend">🛒 E-Commerce Backend</a></h3>
       <p>A RESTful e-commerce API built with Clean Architecture, Domain-Driven Design and CQRS, secured with stateless API-key authentication.</p>
       <p><code>Java 17</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Docker</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ZeekJager/Real-Estate-Management-System">🏠 Real Estate Management System</a></h3>
-      <p>A property listing platform: create, search and filter listings, and manage clients and agents.</p>
-      <p><code>PHP</code> <code>MySQL</code> <code>JavaScript</code> <code>Docker</code></p>
     </td>
   </tr>
 </table>
