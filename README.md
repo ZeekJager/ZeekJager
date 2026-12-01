@@ -1,50 +1,83 @@
-# Hi there 👋
+<div align="center">
 
-# 👨‍💻 About Me
+# Hi, I'm Zekarias 👋
 
-### Hi, I'm Zekarias Tesfaye Abera, a passionate **Software Engineering student** and a developer focused on building web applications. I have a keen interest in **full-stack development**, particularly working with **React** , **SpringBoot**, and **MERN**,  as well as exploring emerging technologies like **Machine Learning** and **AI**.  
+<a href="https://github.com/ZeekJager">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF79C6&center=true&vCenter=true&width=640&lines=Full-stack+developer;Java+%2B+Spring+Boot+%C2%B7+React+%2B+TypeScript;I+ship+tested%2C+documented%2C+deployable+apps" alt="Full-stack developer · Java + Spring Boot · React + TypeScript" />
+</a>
 
-### My goal is to create efficient, scalable, and user-friendly software that solves real-world problems. When I'm not coding, you can find me exploring new tech trends, reading, or improving my skills through hands-on projects.  
+**Software Engineering student at HiLCoE** · based in **Uppsala, Sweden** 🇸🇪 · **open to opportunities**
 
-### I'm excited about contributing to open-source projects and collaborating with other developers to learn and grow together.
-
-### Feel free to connect with me or check out my repositories for more projects!
-
-
-# Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/zekarias-abera-01488b251)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/zachabera1999))
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/Zachabera1999)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zachabera1999#gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetCode&logoColor=white)](https://leetcode.com/zachabera1999/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zachabera1999@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/zachabera1999/)
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/zachabera1999)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/zachabera1999)
 
-# 🛠 Tech Stack:
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-
-
-# GitHub Stats:
-
-![My GitHub Stats](https://github-readme-stats.vercel.app/api?username=ZeekJager&show_icons=true&hide_title=true&count_private=true&hide=prs&theme=radical)
-
-
+</div>
 
 ---
 
-## Most Used Languages
+## ⚡ In short
 
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ZeekJager&langs_count=5&theme=radical)
+- 🧱 I build **full-stack web apps end to end**: Spring Boot and Node.js APIs, React front ends, SQL databases, Docker and CI.
+- 🚚 My senior project is a **fleet management system** with a live map, an offline-first driver app and an ML service that predicts breakdowns.
+- ✅ I care about the unglamorous parts too: **tests, CI pipelines, audit logs, documentation** and a clean commit history.
+- 🧠 I sharpen my problem-solving on **LeetCode** and **Codeforces**, and I'm exploring **machine learning and AI**.
 
+## 🌟 Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ZeekJager/senior-project-fms">
+        <img src="https://raw.githubusercontent.com/ZeekJager/senior-project-fms/master/docs/user-guide/images/fleet-manager-01-dashboard.png" alt="FMS fleet manager dashboard" />
+      </a>
+      <h3><a href="https://github.com/ZeekJager/senior-project-fms">🚚 Fleet Management System</a></h3>
+      <p>Replaces paper job cards for Ethiopian transport operators: dispatch on a live map, an offline-first driver app, repair and fuel tracking, an append-only audit log, and an ML service that predicts breakdowns and late trips.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Redis</code> <code>Python</code> <code>FastAPI</code> <code>Docker</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ZeekJager/Furniture-Store">
+        <img src="https://raw.githubusercontent.com/ZeekJager/Furniture-Store/main/docs/screenshots/home.webp" alt="Deluxe Store home page" />
+      </a>
+      <h3><a href="https://github.com/ZeekJager/Furniture-Store">🛋️ Deluxe Store</a></h3>
+      <p>A full-stack furniture store in one monorepo: a React storefront with search, filters, cart and a dark theme, backed by a Spring Boot REST API with JWT auth, and CI for both halves.</p>
+      <p><code>Java</code> <code>Spring Boot</code> <code>React</code> <code>Vite</code> <code>Docker</code> <code>GitHub Actions</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ZeekJager/E-Commerce-Backend">🛒 E-Commerce Backend</a></h3>
+      <p>A RESTful e-commerce API built with Clean Architecture, Domain-Driven Design and CQRS, secured with stateless API-key authentication.</p>
+      <p><code>Java 17</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Docker</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ZeekJager/Real-Estate-Management-System">🏠 Real Estate Management System</a></h3>
+      <p>A property listing platform: create, search and filter listings, and manage clients and agents.</p>
+      <p><code>PHP</code> <code>MySQL</code> <code>JavaScript</code> <code>Docker</code></p>
+    </td>
+  </tr>
+</table>
+
+## 🛠 Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,react,ts,js,nodejs,express,python,php,cpp,c,cs&perline=12" alt="Java, Spring, React, TypeScript, JavaScript, Node.js, Express, Python, PHP, C++, C, C#" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,githubactions,git,linux,vite,tailwind&perline=12" alt="PostgreSQL, MySQL, MongoDB, Docker, GitHub Actions, Git, Linux, Vite, Tailwind" />
+</p>
+
+## 📊 GitHub activity
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ZeekJager&theme=radical" alt="GitHub stats" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ZeekJager&theme=radical" alt="Most used languages" height="165" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ZeekJager&theme=radical" alt="GitHub streak" />
+</p>
+
+## 🤝 Let's work together
+
+I'm looking for **software engineering roles and internships**, especially full-stack or backend work with Java, Spring Boot and React.
+The fastest way to reach me is [**LinkedIn**](https://linkedin.com/in/zekarias-abera-01488b251) or [**email**](mailto:zachabera1999@gmail.com).
