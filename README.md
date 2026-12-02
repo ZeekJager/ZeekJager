@@ -58,10 +58,21 @@
       <p><code>PHP 8</code> <code>MySQL</code> <code>JavaScript</code> <code>Chart.js</code> <code>Docker</code> <code>GitHub Actions</code></p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/ZeekJager/Hospital-Management-System">
+        <img src="https://raw.githubusercontent.com/ZeekJager/Hospital-Management-System/main/docs/banner.png" alt="Hospital Management System dashboard" />
+      </a>
+      <h3><a href="https://github.com/ZeekJager/Hospital-Management-System">🏥 Hospital Management System</a></h3>
+      <p>A role-based desktop app for running a clinic: separate workspaces for admins, doctors, receptionists and patients, a live dashboard, and appointment booking that can't double-book. A modern FlatLaf UI with light and dark mode, prepared statements, BCrypt passwords and a one-command Docker database.</p>
+      <p><code>Java 17</code> <code>Swing</code> <code>FlatLaf</code> <code>MySQL</code> <code>Maven</code> <code>Docker</code> <code>GitHub Actions</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/ZeekJager/E-Commerce-Backend">🛒 E-Commerce Backend</a></h3>
       <p>A RESTful e-commerce API built with Clean Architecture, Domain-Driven Design and CQRS, secured with stateless API-key authentication.</p>
       <p><code>Java 17</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Docker</code></p>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
