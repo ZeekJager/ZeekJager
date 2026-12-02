@@ -14,6 +14,8 @@
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/zachabera1999)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/zachabera1999)
 
+![Profile views](https://komarev.com/ghpvc/?username=ZeekJager&style=for-the-badge&color=fe428e&label=PROFILE+VIEWS)
+
 </div>
 
 ---
@@ -78,7 +80,9 @@
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ZeekJager&theme=radical" alt="GitHub stats" height="165" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ZeekJager&theme=radical" alt="Most used languages" height="165" />
+</p>
+<p align="center">
+  <img src="./assets/languages-card.svg" alt="Most used languages" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ZeekJager&theme=radical" alt="GitHub streak" />

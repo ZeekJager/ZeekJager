@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - .github/scripts/grade-card.mjs
+      - .github/scripts/languages-card.mjs
       - .github/workflows/grade-card.yml
 
 permissions:
@@ -25,19 +26,21 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Build the card
-        run: node .github/scripts/grade-card.mjs
+      - name: Build the cards
+        run: |
+          node .github/scripts/grade-card.mjs
+          node .github/scripts/languages-card.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USER: ${{ github.repository_owner }}
       - name: Commit if it changed
         run: |
-          if git diff --quiet -- assets/grade-card.svg && git ls-files --error-unmatch assets/grade-card.svg >/dev/null 2>&1; then
+          git add assets/grade-card.svg assets/languages-card.svg
+          if git diff --cached --quiet; then
             echo "No change."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add assets/grade-card.svg
-          git commit -m "Refresh report card"
+          git commit -m "Refresh profile cards"
           git push
