@@ -14,6 +14,8 @@
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/zachabera1999)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/zachabera1999)
 
+![Profile views](https://komarev.com/ghpvc/?username=ZeekJager&style=for-the-badge&color=fe428e&label=PROFILE+VIEWS)
+
 </div>
 
 ---
