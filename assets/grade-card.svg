@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="276" viewBox="0 0 495 276" role="img" aria-labelledby="t d">
+  <title id="t">ZeekJager's GitHub report card: overall B+</title>
+  <desc id="d">Commits: 555 (A); Pull requests: 189 (A+); Code reviews: 18 (B); Repositories: 8 (B+); Active days: 104 (B-); Longest streak: 10 (C)</desc>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; }
+    .title { font-size: 18px; font-weight: 700; fill: #fe428e; }
+    .sub { font-size: 12px; fill: #a9fef7; }
+    .label { font-size: 13px; fill: #e6edf3; }
+    .value { font-size: 13px; font-weight: 600; fill: #f8d847; }
+    .grade { font-size: 14px; font-weight: 800; }
+    .big { font-size: 46px; font-weight: 800; }
+    .small { font-size: 11px; fill: #8b949e; }
+    .row { opacity: 0; animation: in .5s ease forwards; }
+    @keyframes in { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .row { animation: none; opacity: 1; } }
+  </style>
+  <rect x="0.5" y="0.5" width="494" height="275" rx="10" fill="#141321" stroke="#e4e2e2" stroke-opacity=".2"/>
+  <text x="25" y="34" class="title">GitHub Report Card</text>
+  <text x="470" y="34" class="sub" text-anchor="end">past 12 months · 770 contributions</text>
+  <circle cx="85" cy="148" r="52" fill="#58a6ff18" stroke="#58a6ff" stroke-width="4"/>
+  <text x="85" y="164" class="big" text-anchor="middle" fill="#58a6ff">B+</text>
+  <text x="85" y="222" class="small" text-anchor="middle">overall grade</text>
+  
+  <g transform="translate(0 62)" class="row" style="animation-delay:150ms">
+    <text x="165" y="15" class="label">Commits</text>
+    <text x="320" y="15" class="value" text-anchor="end">555</text>
+    <rect x="330" y="7" width="90" height="8" rx="4" fill="#ffffff14"/>
+    <rect x="330" y="7" width="66.6" height="8" rx="4" fill="#3fb950"/>
+    <rect x="432" y="-1" width="44" height="24" rx="6" fill="#3fb95022" stroke="#3fb950"/>
+    <text x="454" y="16" class="grade" text-anchor="middle" fill="#3fb950">A</text>
+  </g>
+  <g transform="translate(0 92)" class="row" style="animation-delay:240ms">
+    <text x="165" y="15" class="label">Pull requests</text>
+    <text x="320" y="15" class="value" text-anchor="end">189</text>
+    <rect x="330" y="7" width="90" height="8" rx="4" fill="#ffffff14"/>
+    <rect x="330" y="7" width="90.0" height="8" rx="4" fill="#3fb950"/>
+    <rect x="432" y="-1" width="44" height="24" rx="6" fill="#3fb95022" stroke="#3fb950"/>
+    <text x="454" y="16" class="grade" text-anchor="middle" fill="#3fb950">A+</text>
+  </g>
+  <g transform="translate(0 122)" class="row" style="animation-delay:330ms">
+    <text x="165" y="15" class="label">Code reviews</text>
+    <text x="320" y="15" class="value" text-anchor="end">18</text>
+    <rect x="330" y="7" width="90" height="8" rx="4" fill="#ffffff14"/>
+    <rect x="330" y="7" width="36.0" height="8" rx="4" fill="#58a6ff"/>
+    <rect x="432" y="-1" width="44" height="24" rx="6" fill="#58a6ff22" stroke="#58a6ff"/>
+    <text x="454" y="16" class="grade" text-anchor="middle" fill="#58a6ff">B</text>
+  </g>
+  <g transform="translate(0 152)" class="row" style="animation-delay:420ms">
+    <text x="165" y="15" class="label">Repositories</text>
+    <text x="320" y="15" class="value" text-anchor="end">8</text>
+    <rect x="330" y="7" width="90" height="8" rx="4" fill="#ffffff14"/>
+    <rect x="330" y="7" width="48.0" height="8" rx="4" fill="#58a6ff"/>
+    <rect x="432" y="-1" width="44" height="24" rx="6" fill="#58a6ff22" stroke="#58a6ff"/>
+    <text x="454" y="16" class="grade" text-anchor="middle" fill="#58a6ff">B+</text>
+  </g>
+  <g transform="translate(0 182)" class="row" style="animation-delay:510ms">
+    <text x="165" y="15" class="label">Active days</text>
+    <text x="320" y="15" class="value" text-anchor="end">104</text>
+    <rect x="330" y="7" width="90" height="8" rx="4" fill="#ffffff14"/>
+    <rect x="330" y="7" width="31.2" height="8" rx="4" fill="#58a6ff"/>
+    <rect x="432" y="-1" width="44" height="24" rx="6" fill="#58a6ff22" stroke="#58a6ff"/>
+    <text x="454" y="16" class="grade" text-anchor="middle" fill="#58a6ff">B-</text>
+  </g>
+  <g transform="translate(0 212)" class="row" style="animation-delay:600ms">
+    <text x="165" y="15" class="label">Longest streak</text>
+    <text x="320" y="15" class="value" text-anchor="end">10 days</text>
+    <rect x="330" y="7" width="90" height="8" rx="4" fill="#ffffff14"/>
+    <rect x="330" y="7" width="20.0" height="8" rx="4" fill="#f8d847"/>
+    <rect x="432" y="-1" width="44" height="24" rx="6" fill="#f8d84722" stroke="#f8d847"/>
+    <text x="454" y="16" class="grade" text-anchor="middle" fill="#f8d847">C</text>
+  </g>
+  <text x="470" y="264" class="small" text-anchor="end">updated 2026-12-02</text>
+</svg>
