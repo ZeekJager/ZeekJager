@@ -78,7 +78,9 @@
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ZeekJager&theme=radical" alt="GitHub stats" height="165" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ZeekJager&theme=radical" alt="Most used languages" height="165" />
+</p>
+<p align="center">
+  <img src="./assets/languages-card.svg" alt="Most used languages" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ZeekJager&theme=radical" alt="GitHub streak" />
