@@ -8,7 +8,7 @@
 
 **Software Engineering student at HiLCoE** · based in **Uppsala, Sweden** 🇸🇪 · **open to opportunities**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/zekarias-abera-01488b251)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zekarias-tesfaye-abera-01488b251/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zachabera1999@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/zachabera1999/)
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/zachabera1999)
@@ -73,6 +73,10 @@
 ## 📊 GitHub activity
 
 <p align="center">
+  <img src="./assets/grade-card.svg" alt="GitHub report card: activity over the past 12 months graded from A+ to F" />
+</p>
+
+<p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ZeekJager&theme=radical" alt="GitHub stats" height="165" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ZeekJager&theme=radical" alt="Most used languages" height="165" />
 </p>
@@ -83,4 +87,4 @@
 ## 🤝 Let's work together
 
 I'm looking for **software engineering roles and internships**, especially full-stack or backend work with Java, Spring Boot and React.
-The fastest way to reach me is [**LinkedIn**](https://linkedin.com/in/zekarias-abera-01488b251) or [**email**](mailto:zachabera1999@gmail.com).
+The fastest way to reach me is [**LinkedIn**](https://www.linkedin.com/in/zekarias-tesfaye-abera-01488b251/) or [**email**](mailto:zachabera1999@gmail.com).

@@ -1,0 +1,43 @@
+name: Refresh report card
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # daily, 03:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/scripts/grade-card.mjs
+      - .github/workflows/grade-card.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: grade-card
+  cancel-in-progress: true
+
+jobs:
+  card:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build the card
+        run: node .github/scripts/grade-card.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ${{ github.repository_owner }}
+      - name: Commit if it changed
+        run: |
+          if git diff --quiet -- assets/grade-card.svg && git ls-files --error-unmatch assets/grade-card.svg >/dev/null 2>&1; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add assets/grade-card.svg
+          git commit -m "Refresh report card"
+          git push
