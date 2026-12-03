@@ -72,7 +72,14 @@
       <p>A RESTful e-commerce API built with Clean Architecture, Domain-Driven Design and CQRS, secured with stateless API-key authentication.</p>
       <p><code>Java 17</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Docker</code></p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ZeekJager/TradeLicense-Backend">
+        <img src="https://raw.githubusercontent.com/ZeekJager/TradeLicense-Backend/main/docs/screenshots/banner.png" alt="TradeLicense business licensing workflow" />
+      </a>
+      <h3><a href="https://github.com/ZeekJager/TradeLicense-Backend">🪪 TradeLicense</a></h3>
+      <p>Business licensing without the paperwork maze: customers apply and upload documents, reviewers inspect every file, approvers issue numbered licenses, and anyone can verify a license on a public page. A domain-driven Spring Boot API with role-based security and ownership checks, and a React workspace for each role.</p>
+      <p><code>Java 17</code> <code>Spring Boot</code> <code>React</code> <code>TypeScript</code> <code>Redux Toolkit</code> <code>Docker</code> <code>GitHub Actions</code></p>
+    </td>
   </tr>
 </table>
 
