@@ -33,7 +33,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ZeekJager/senior-project-fms">
-        <img src="./assets/fms-dashboard.png" alt="FleetWay fleet manager dashboard" />
+        <img src="./assets/fms-live-map.png" alt="FleetWay live map: trucks moving between Addis Ababa and its routes, with trip counters and a live fleet list" />
       </a>
       <h3><a href="https://github.com/ZeekJager/senior-project-fms">🚚 Fleet Management System</a></h3>
       <p>Replaces paper job cards for Ethiopian transport operators: dispatch on a live map, an offline-first driver app, repair and fuel tracking, an append-only audit log, and an ML service that predicts breakdowns and late trips.</p>
