@@ -8,6 +8,7 @@
 
 **Software Engineering student at HiLCoE** · based in **Uppsala, Sweden** 🇸🇪 · **open to opportunities**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-zekarias.tech-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://zekarias.tech)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zekarias-tesfaye-abera-01488b251/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zachabera1999@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/zachabera1999/)
