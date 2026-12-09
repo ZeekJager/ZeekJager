@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="212" viewBox="0 0 495 212" role="img" aria-labelledby="t d">
   <title id="t">ZeekJager's most used languages</title>
-  <desc id="d">TypeScript 30.4%, Java 18.9%, JavaScript 18.0%, Python 16.7%, C 7.0%, PLpgSQL 5.6%, Other 3.4%</desc>
+  <desc id="d">TypeScript 32.9%, Java 20.5%, Python 18.1%, JavaScript 11.1%, C 7.5%, PLpgSQL 6.1%, Other 3.7%</desc>
   <style>
     text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; }
     .title { font-size: 18px; font-weight: 700; fill: #fe428e; }
@@ -13,47 +13,47 @@
   <text x="470" y="34" class="sub" text-anchor="end">across 18 public repos</text>
   <clipPath id="bar"><rect x="25" y="58" width="445" height="12" rx="6"/></clipPath>
   <g clip-path="url(#bar)">
-    <rect x="25.00" y="58" width="135.17" height="12" fill="#fe428e"/>
-    <rect x="160.17" y="58" width="84.06" height="12" fill="#f8d847"/>
-    <rect x="244.22" y="58" width="80.03" height="12" fill="#3fb950"/>
-    <rect x="324.26" y="58" width="74.40" height="12" fill="#58a6ff"/>
-    <rect x="398.65" y="58" width="30.99" height="12" fill="#bc8cff"/>
-    <rect x="429.64" y="58" width="25.13" height="12" fill="#f0883e"/>
-    <rect x="454.77" y="58" width="15.23" height="12" fill="#6e7681"/>
+    <rect x="25.00" y="58" width="146.44" height="12" fill="#fe428e"/>
+    <rect x="171.44" y="58" width="91.07" height="12" fill="#f8d847"/>
+    <rect x="262.51" y="58" width="80.60" height="12" fill="#3fb950"/>
+    <rect x="343.11" y="58" width="49.59" height="12" fill="#58a6ff"/>
+    <rect x="392.70" y="58" width="33.57" height="12" fill="#bc8cff"/>
+    <rect x="426.27" y="58" width="27.22" height="12" fill="#f0883e"/>
+    <rect x="453.50" y="58" width="16.50" height="12" fill="#6e7681"/>
   </g>
   <g transform="translate(25.0 98)">
     <circle cx="6" cy="0" r="6" fill="#fe428e"/>
     <text x="20" y="5" class="lang">TypeScript</text>
-    <text x="202.5" y="5" class="pct" text-anchor="end" fill="#fe428e">30.4%</text>
+    <text x="202.5" y="5" class="pct" text-anchor="end" fill="#fe428e">32.9%</text>
   </g>
   <g transform="translate(247.5 98)">
     <circle cx="6" cy="0" r="6" fill="#f8d847"/>
     <text x="20" y="5" class="lang">Java</text>
-    <text x="202.5" y="5" class="pct" text-anchor="end" fill="#f8d847">18.9%</text>
+    <text x="202.5" y="5" class="pct" text-anchor="end" fill="#f8d847">20.5%</text>
   </g>
   <g transform="translate(25.0 124)">
     <circle cx="6" cy="0" r="6" fill="#3fb950"/>
-    <text x="20" y="5" class="lang">JavaScript</text>
-    <text x="202.5" y="5" class="pct" text-anchor="end" fill="#3fb950">18.0%</text>
+    <text x="20" y="5" class="lang">Python</text>
+    <text x="202.5" y="5" class="pct" text-anchor="end" fill="#3fb950">18.1%</text>
   </g>
   <g transform="translate(247.5 124)">
     <circle cx="6" cy="0" r="6" fill="#58a6ff"/>
-    <text x="20" y="5" class="lang">Python</text>
-    <text x="202.5" y="5" class="pct" text-anchor="end" fill="#58a6ff">16.7%</text>
+    <text x="20" y="5" class="lang">JavaScript</text>
+    <text x="202.5" y="5" class="pct" text-anchor="end" fill="#58a6ff">11.1%</text>
   </g>
   <g transform="translate(25.0 150)">
     <circle cx="6" cy="0" r="6" fill="#bc8cff"/>
     <text x="20" y="5" class="lang">C</text>
-    <text x="202.5" y="5" class="pct" text-anchor="end" fill="#bc8cff">7.0%</text>
+    <text x="202.5" y="5" class="pct" text-anchor="end" fill="#bc8cff">7.5%</text>
   </g>
   <g transform="translate(247.5 150)">
     <circle cx="6" cy="0" r="6" fill="#f0883e"/>
     <text x="20" y="5" class="lang">PLpgSQL</text>
-    <text x="202.5" y="5" class="pct" text-anchor="end" fill="#f0883e">5.6%</text>
+    <text x="202.5" y="5" class="pct" text-anchor="end" fill="#f0883e">6.1%</text>
   </g>
   <g transform="translate(25.0 176)">
     <circle cx="6" cy="0" r="6" fill="#6e7681"/>
     <text x="20" y="5" class="lang">Other</text>
-    <text x="202.5" y="5" class="pct" text-anchor="end" fill="#6e7681">3.4%</text>
+    <text x="202.5" y="5" class="pct" text-anchor="end" fill="#6e7681">3.7%</text>
   </g>
 </svg>
