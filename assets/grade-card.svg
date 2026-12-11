@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="276" viewBox="0 0 495 276" role="img" aria-labelledby="t d">
   <title id="t">ZeekJager's GitHub report card: overall A-</title>
-  <desc id="d">Commits: 618 (A); Pull requests: 207 (A+); Code reviews: 18 (B); Repositories: 10 (A); Active days: 110 (B); Longest streak: 11 (C+)</desc>
+  <desc id="d">Commits: 621 (A); Pull requests: 207 (A+); Code reviews: 18 (B); Repositories: 9 (A-); Active days: 111 (B); Longest streak: 11 (C+)</desc>
   <style>
     text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; }
     .title { font-size: 18px; font-weight: 700; fill: #fe428e; }
@@ -16,16 +16,16 @@
   </style>
   <rect x="0.5" y="0.5" width="494" height="275" rx="10" fill="#141321" stroke="#e4e2e2" stroke-opacity=".2"/>
   <text x="25" y="34" class="title">GitHub Report Card</text>
-  <text x="470" y="34" class="sub" text-anchor="end">past 12 months · 851 contributions</text>
+  <text x="470" y="34" class="sub" text-anchor="end">past 12 months · 854 contributions</text>
   <circle cx="85" cy="148" r="52" fill="#3fb95018" stroke="#3fb950" stroke-width="4"/>
   <text x="85" y="164" class="big" text-anchor="middle" fill="#3fb950">A-</text>
   <text x="85" y="222" class="small" text-anchor="middle">overall grade</text>
   
   <g transform="translate(0 62)" class="row" style="animation-delay:150ms">
     <text x="165" y="15" class="label">Commits</text>
-    <text x="320" y="15" class="value" text-anchor="end">618</text>
+    <text x="320" y="15" class="value" text-anchor="end">621</text>
     <rect x="330" y="7" width="90" height="8" rx="4" fill="#ffffff14"/>
-    <rect x="330" y="7" width="74.2" height="8" rx="4" fill="#3fb950"/>
+    <rect x="330" y="7" width="74.5" height="8" rx="4" fill="#3fb950"/>
     <rect x="432" y="-1" width="44" height="24" rx="6" fill="#3fb95022" stroke="#3fb950"/>
     <text x="454" y="16" class="grade" text-anchor="middle" fill="#3fb950">A</text>
   </g>
@@ -47,17 +47,17 @@
   </g>
   <g transform="translate(0 152)" class="row" style="animation-delay:420ms">
     <text x="165" y="15" class="label">Repositories</text>
-    <text x="320" y="15" class="value" text-anchor="end">10</text>
+    <text x="320" y="15" class="value" text-anchor="end">9</text>
     <rect x="330" y="7" width="90" height="8" rx="4" fill="#ffffff14"/>
-    <rect x="330" y="7" width="60.0" height="8" rx="4" fill="#3fb950"/>
+    <rect x="330" y="7" width="54.0" height="8" rx="4" fill="#3fb950"/>
     <rect x="432" y="-1" width="44" height="24" rx="6" fill="#3fb95022" stroke="#3fb950"/>
-    <text x="454" y="16" class="grade" text-anchor="middle" fill="#3fb950">A</text>
+    <text x="454" y="16" class="grade" text-anchor="middle" fill="#3fb950">A-</text>
   </g>
   <g transform="translate(0 182)" class="row" style="animation-delay:510ms">
     <text x="165" y="15" class="label">Active days</text>
-    <text x="320" y="15" class="value" text-anchor="end">110</text>
+    <text x="320" y="15" class="value" text-anchor="end">111</text>
     <rect x="330" y="7" width="90" height="8" rx="4" fill="#ffffff14"/>
-    <rect x="330" y="7" width="33.0" height="8" rx="4" fill="#58a6ff"/>
+    <rect x="330" y="7" width="33.3" height="8" rx="4" fill="#58a6ff"/>
     <rect x="432" y="-1" width="44" height="24" rx="6" fill="#58a6ff22" stroke="#58a6ff"/>
     <text x="454" y="16" class="grade" text-anchor="middle" fill="#58a6ff">B</text>
   </g>
@@ -69,5 +69,5 @@
     <rect x="432" y="-1" width="44" height="24" rx="6" fill="#f8d84722" stroke="#f8d847"/>
     <text x="454" y="16" class="grade" text-anchor="middle" fill="#f8d847">C+</text>
   </g>
-  <text x="470" y="264" class="small" text-anchor="end">updated 2026-12-10</text>
+  <text x="470" y="264" class="small" text-anchor="end">updated 2026-12-11</text>
 </svg>
