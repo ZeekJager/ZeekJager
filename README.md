@@ -26,7 +26,7 @@
 - 🧱 I build **full-stack web apps end to end**: Spring Boot and Node.js APIs, React front ends, SQL databases, Docker and CI.
 - 🚚 My senior project is a **fleet management system** with a live map, an offline-first driver app and an ML service that predicts breakdowns.
 - ✅ I care about the unglamorous parts too: **tests, CI pipelines, audit logs, documentation** and a clean commit history.
-- 🧠 I sharpen my problem-solving on **LeetCode** and **Codeforces**, and I'm exploring **machine learning and AI**.
+- 🧠 I like exploring **machine learning and AI**.
 
 ## 🌟 Featured projects
 
