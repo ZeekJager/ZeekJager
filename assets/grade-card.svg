@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="276" viewBox="0 0 495 276" role="img" aria-labelledby="t d">
   <title id="t">ZeekJager's GitHub report card: overall A-</title>
-  <desc id="d">Commits: 621 (A); Pull requests: 207 (A+); Code reviews: 18 (B); Repositories: 9 (A-); Active days: 111 (B); Longest streak: 11 (C+)</desc>
+  <desc id="d">Commits: 621 (A); Pull requests: 207 (A+); Code reviews: 18 (B); Repositories: 9 (A-); Active days: 110 (B); Longest streak: 11 (C+)</desc>
   <style>
     text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; }
     .title { font-size: 18px; font-weight: 700; fill: #fe428e; }
@@ -55,9 +55,9 @@
   </g>
   <g transform="translate(0 182)" class="row" style="animation-delay:510ms">
     <text x="165" y="15" class="label">Active days</text>
-    <text x="320" y="15" class="value" text-anchor="end">111</text>
+    <text x="320" y="15" class="value" text-anchor="end">110</text>
     <rect x="330" y="7" width="90" height="8" rx="4" fill="#ffffff14"/>
-    <rect x="330" y="7" width="33.3" height="8" rx="4" fill="#58a6ff"/>
+    <rect x="330" y="7" width="33.0" height="8" rx="4" fill="#58a6ff"/>
     <rect x="432" y="-1" width="44" height="24" rx="6" fill="#58a6ff22" stroke="#58a6ff"/>
     <text x="454" y="16" class="grade" text-anchor="middle" fill="#58a6ff">B</text>
   </g>
@@ -69,5 +69,5 @@
     <rect x="432" y="-1" width="44" height="24" rx="6" fill="#f8d84722" stroke="#f8d847"/>
     <text x="454" y="16" class="grade" text-anchor="middle" fill="#f8d847">C+</text>
   </g>
-  <text x="470" y="264" class="small" text-anchor="end">updated 2026-12-19</text>
+  <text x="470" y="264" class="small" text-anchor="end">updated 2026-12-20</text>
 </svg>
